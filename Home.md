@@ -9,7 +9,7 @@ How to use FP Predict Plus operator from Red Hat Market for predicting fraud
 # Author
 
 * Sharath Kumar R K  <sharrkum@in.ibm.com>
-* Manjula G. Hosurmath  <mhosurma@in.ibm.com>
+* Manjula G Hosurmath  <mhosurma@in.ibm.com>
 
 # URLs
 
