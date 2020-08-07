@@ -8,8 +8,6 @@ How to use FP Predict Plus operator from Red Hat Market for predicting fraud
 
 # Author
 
-> Provide names and IBM email addresses.
-
 * Sharath Kumar R K  <sharrkum@in.ibm.comm>
 * Manjula G. Hosurmath  <mhosurma@in.ibm.com>
 
@@ -45,7 +43,7 @@ Examples of binary classification problems include:
 
 * Given an example, classify if it is spam or not.
 * Given recent user behavior, classify as churn or not.
-* Given recent transactions, classify as fraudulent or not.
+* Given recent transactions, classify as fraudulent or not (`this code pattern`).
 
 # Flow
 
@@ -59,7 +57,7 @@ Examples of binary classification problems include:
 
 # Instructions
 
-> Find the detailed steps for this pattern in the [readme file](https://github.com/IBM/fraud-prediction-using-FPPredictPlus/blob/master/README.md). The steps will show you how to:
+Find the detailed steps for this pattern in the [readme file](https://github.com/IBM/fraud-prediction-using-FPPredictPlus/blob/master/README.md). The steps will show you how to:
 
 1.  Add the data
 2.  Create a job
@@ -85,8 +83,6 @@ Examples of binary classification problems include:
 * NA
 
 # Related IBM Developer content
-
-> List any IBM Developer resources that are closely related to this pattern, such as other patterns, blog posts, tutorials, etc..
 
 * [Install and setup FP predict Plus operator on OpenShift cluster](https://github.com/IBM/getting-started-with-fppredictplus)
 * [Predict customer spend using FP Predict Plus](https://github.com/IBM/predict-customer-spend-using-FPPredictPlus)
