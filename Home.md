@@ -1,6 +1,6 @@
 # Short title
 
-Fraud Prediction using FP PredictPlus
+Fraud Prediction using FP Predict Plus
 
 # Long title
 
@@ -59,16 +59,18 @@ Examples of binary classification problems include:
 
 # Instructions
 
-> Find the detailed steps for this pattern in the [readme file](https://github.com/IBM/offline_order_processing_during_pandemics/blob/master/README.md). The steps will show you how to:
+> Find the detailed steps for this pattern in the [readme file](https://github.com/IBM/fraud-prediction-using-FPPredictPlus/blob/master/README.md). The steps will show you how to:
 
-1. Clone the repo
-2. Setup Watson Speech to Text
-3. Setup Watson Language Translator
-4. Setup Watson Knowledge Studio and Natural Language Understanding
-5. Setup IBM Db2
-6. Add the Credentials to the Application
-7. Deploy the Application to Cloud Foundry
-8. Analyze the results
+1.  Add the data
+2.  Create a job
+3.  Review the job details
+4.  Analyze results
+5.  Download the model file
+6.  Prediction using new data
+7.  Create predict job
+8.  Check job summary
+9.  Analyze results of predict job
+10. Download predicted results
 
 # Components and services
 
